@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35013.160
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CodingRefresher", "CodingRefresher\CodingRefresher.csproj", "{047E3DA3-8129-4D99-B75D-910ACFB95FFE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{047E3DA3-8129-4D99-B75D-910ACFB95FFE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{047E3DA3-8129-4D99-B75D-910ACFB95FFE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{047E3DA3-8129-4D99-B75D-910ACFB95FFE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{047E3DA3-8129-4D99-B75D-910ACFB95FFE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FFF77FA7-17B6-475F-8166-7B3E8F2ECD9E}
+	EndGlobalSection
+EndGlobal

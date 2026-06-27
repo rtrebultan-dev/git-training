@@ -1,0 +1,6 @@
+@CodingRefresher_HostAddress = http://localhost:5259
+
+GET {{CodingRefresher_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
